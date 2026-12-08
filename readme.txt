@@ -2,7 +2,7 @@
 Contributors: mediumraredev, brugman
 Tags: environment, env, debug, staging, production
 Requires at least: 5.5
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.4.2
 License: GPLv3
 
